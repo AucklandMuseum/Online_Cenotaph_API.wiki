@@ -1,6 +1,21 @@
 Welcome to the Auckland Museum API wiki!
 
-# Json Viewer
+#Introduction
+Have you ever wondered what's behind the closed doors of the museum? Whats hidden away in the storerooms? Where do all the objects come from? When do they come from and what are they made of? With only 10% of the Museum’s objects on display how are we to answer these broader questions of the collection? 
+
+In a landmark Future Museum project we have opened up our catalogue so that you can begin to explore and investigate 163 years of your Museum’s collecting history.
+
+Auckland Museum’s Collections Online celebrated its first anniversary last year. Now researchers, educators and the interested public have free and open access to around one million collection records. We have released the collection via an API using the principles of Linked Open Data, which means that, not only is it available on our museum website, it can also be searched via any number of specialist aggregators and applications. 
+
+#What is an API?
+API stands for 'application programming interface', it is basically a set of instructions that allows two pieces of software to communicate with each other - allowing you to plug your website into another.
+If you have already used our Collections Online, then you have seen the API in action. Getting to the website mirrors the system used by the API. When you access the URL, your browser is making a request to the Auckland Museum API, which is delivering the data to you via our webpage. 
+The new public API allows you to bypass the website and make searches directly to the database that runs the website and have the results delivered to you as raw data.
+
+#Why does Auckland Museum have an API?
+For the past 160 years, our Curators, Collection Managers and volunteers have been creating descriptions, classifications and taxonomies and as a result we have amassed a huge amount of data about the collection in our care. Because Future Museum aims to open up our collections and engage with online communities we have adopted an ‘open first’ approach and the public API allows detailed open access to the collection.
+
+# Getting Started - Json Viewer
 The Auckland Museum API provided responses using the JSON data standard. In order to view the data that the API sends back you will need some way to view JSON data. We recommend you install a JSON viewer for your browser.
 
 
