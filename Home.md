@@ -306,6 +306,19 @@ Boolean Searches.
 }
 ```
 
+#Source Filtering (select which fields are returned)
+
+```
+{
+	"_source": {
+        "includes": [ "dc_title", "dc_description", "displayLocation" ]
+	}
+}
+```
+
+
+
+
 # Faceted Search
 Elasticsearch has functionality called aggregations, which allow you to generate sophisticated analytics over the data.
 Agrregations can be run over all the available fields. We are setting the `size`to zero as we don’t need the actual search results we just want the summary. Returning zero hits will also speeds up the query.
