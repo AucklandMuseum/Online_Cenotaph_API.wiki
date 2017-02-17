@@ -1,23 +1,18 @@
-Welcome to the Auckland War Memorial Museum API wiki!
-
-#Introduction
+# Introduction
 Have you ever wondered what's behind the closed doors of the museum? What's hidden away in the storerooms? Where all the objects come from and what they're made of? With only 10% of the Museum’s objects on display, how can we answer these broader questions about the collection?
 
 In a landmark Future Museum project we have opened up our catalogue so that you can begin to explore and investigate 163 years of your Museum’s collecting history.
 
-Auckland Museum’s Collections Online celebrated its first anniversary last year. Now, researchers, educators and the public have free and open access to around one million collection records. We have released the collection via an API using the principles of Linked Open Data, which means that, not only is it available on our museum website, it can also be searched via any number of specialist aggregators and applications. 
+Auckland Museum’s Collections Online celebrated its first anniversary last year. Now, researchers, educators and the public have free and open access to around one million collection records. We have released the collection using the principles of Linked Open Data, which means that, not only is it available on our museum website, it can also be searched via any number of specialist aggregators and applications. 
 
-#What is an API?
-An **A**ppication **P**rogramming **I**nterface is essentially a set of instructions that tells two pieces of software how to communicate with one other — allowing you to build an app or integrate your website into another, for example.
-
-If you have used Collections Online on our website, then you've already seen the API in action. Getting to the website mirrors the system used by the API. When you put in keywords and hit enter, your browser makes a request to the API, which delivers the data as search results.
-
-The new public API allows you to bypass the website and send requests directly to the database that runs the website. Seeing the raw data can be very useful for a variety of reasons.
-
-#Why does Auckland Museum have an API?
 For the past 160 years, our Curators, Collection Managers, and volunteers have been creating descriptions, classifications and taxonomies — meaning we have amassed a huge amount of data about the objects in our care.
 
-One of the aims of Future Museum is to open up our collections and engage with online communities. The public API, which allows detailed open access to collection data, is a major part of our 'open-first' approach that fulfils this aim.
+One of the aims of [Future Museum](http://www.aucklandmuseum.com/future-museum) is to open up our collections and engage with online communities. The public API, which allows detailed open access to collection data, is a major part of our 'open-first' approach that fulfils this aim.
+
+# What is an API?
+An **A**pplication **P**rogramming **I**nterface is essentially a set of instructions that tells two pieces of software how to communicate with one other — allowing you to build an app or integrate your website into another, for example.
+
+If you have used [Collections Online](http://www.aucklandmuseum.com/collections) on our website, then you've already seen the API in action. When you put in keywords and hit enter, your browser makes a request to the API, which delivers the data as search results. With the API, you can bypass the website and send requests directly to the database that runs the website — particularly useful if you're a researcher or app developer; seeing the raw data can be very useful for a variety of reasons.
 
 # Getting Started — JSON Viewer
 Our API provides responses using the [JSON](http://www.w3schools.com/js/js_json_intro.asp) data standard. In order to view the data that the API sends back, you'll need some way to look at JSON-formatted data. Most modern browsers — i.e., [Chrome](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh), [Safari](https://github.com/rfletcher/safari-json-formatter), and [Firefox](https://addons.mozilla.org/en-us/firefox/addon/jsonview/) — have extensions that can do this for you.
