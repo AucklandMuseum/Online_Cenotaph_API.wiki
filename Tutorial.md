@@ -311,6 +311,20 @@ Boolean Searches.
 }
 ```
 
+#To all CC BY records and select only the top 8 fields:
+```
+{
+    "fields" : ["lastModifiedOn", "_id", "copyright", "dc_contributor", "dc_description", "dc_identifier", "primaryRepresentation","appellation.Primary Title"],
+    "query": {
+        "match": {
+            "copyright": "CC BY"
+        }
+    }
+ }
+```
+
+
+
 
 
 
