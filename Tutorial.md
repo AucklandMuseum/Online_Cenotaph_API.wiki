@@ -170,7 +170,7 @@ http://api.aucklandmuseum.com/search/collectionsonline/_search?q=dc_description:
 
 We can specify the address of the record — the collections area, object or library sub-collection, and the ID of the record. Using those three pieces of information, we can return the original JSON document:
 
-eg. http://api.aucklandmuseum.com/id/library/ephemera/13270 
+eg. http://api.aucklandmuseum.com/id/library/ephemera/19176
 
 ```	humanhistory/object/{ID}  
 	naturalsciences/object/{ID}  
