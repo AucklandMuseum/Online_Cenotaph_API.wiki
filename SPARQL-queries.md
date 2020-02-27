@@ -1,5 +1,5 @@
-Sample Queries for the Auckland Museum Sparql Endpoint
-
+Sample Queries for the Auckland Museum [SPARQL](http://www.w3.org/TR/rdf-sparql-query/) endpoint at https://api.aucklandmuseum.com/sparql.
+Takes either '`application/sparql-results+json`' or '`application/sparql-results+xml`' 'Accept' headers.
 
 ## Find the copyright status of objects in the collections
 ```sparql
