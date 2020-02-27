@@ -1,7 +1,7 @@
 Sample Queries for the Auckland Museum [SPARQL](http://www.w3.org/TR/rdf-sparql-query/) endpoint at https://api.aucklandmuseum.com/sparql.
 Takes either '`application/sparql-results+json`' or '`application/sparql-results+xml`' 'Accept' headers.
 
-## Find the copyright status of objects in the collections
+## Copyright statements
 ```sparql
 PREFIX rdf:<http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX ecrm: <http://erlangen-crm.org/current/>
@@ -25,7 +25,7 @@ ORDER BY DESC (?count)
 ```
 
 
-## Count of Ranks in WWII
+## WWII ranks
 ````sparql
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX am:  <http://collections.aucklandmuseum.com/ontology/core/>
@@ -40,7 +40,7 @@ GROUP BY (?rank)
 ORDER BY DESC (?count)
 ````
 
-## Count of Tonnage, Horses, men and officers onboard WW1 transport ships/
+## Tonnage, horses, men, and officers aboard WW1 transport ships
 
 ````sparql
 PREFIX am:<http://collections.aucklandmuseum.com/ontology/core/>
