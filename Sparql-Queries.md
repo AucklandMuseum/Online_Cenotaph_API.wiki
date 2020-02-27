@@ -2,52 +2,56 @@ Sample Queries for the Auckland Museum Sparql Endpoint
 
 
 ## Find the copyright status of objects in the collections
-```
+```sparql
 PREFIX rdf:<http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX ecrm: <http://erlangen-crm.org/current/>
-select ?copyright ?count(count(?x) as ?count) where { 
+
+SELECT ?statement (COUNT(?record) AS ?count) WHERE { 
   
-  #Uncomment to limit search to Documentary Heritage#
-  #?x rdf:type ecrm:E84_Information_Carrier.
+  #Just Documentary Heritage
+  #?record rdf:type ecrm:E84_Information_Carrier.
   	
-  #Uncomment to limit search to Natural Sciences#
-  #?x rdf:type ecrm:E20_Biological_Object.
+  #Just Natural Sciences
+  #?record rdf:type ecrm:E20_Biological_Object.
   
-  #Uncomment to limit search to Human History#
-  #?x rdf:type ecrm:E22_Man-Made_Object.
+  #Just Human History
+  #?record rdf:type ecrm:E22_Man-Made_Object.
   
-  ?x ecrm:P138_has_representation/ecrm:P75_possesses/rdf:value ?copyright.
+  ?record ecrm:P138_has_representation/ecrm:P75_possesses/rdf:value ?statement.
   }
-Group by ?copyright 
+
+GROUP BY (?statement)
+ORDER BY DESC (?count)
 ```
 
 
 ## Count of Ranks in WWII
-````
-PREFIX am:<http://collections.aucklandmuseum.com/ontology/core/>
-prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+````sparql
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX am:  <http://collections.aucklandmuseum.com/ontology/core/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 
-SELECT ?rank (count (?person) as ?count) where
- {
-  
- ?person am:keywords "World War II, 1939-1945/War".
- ?person am:embarkation/am:rankOnEmbarkation ?rank
-
+SELECT ?rank (COUNT (?person) AS ?count) WHERE {
+  ?person am:war/rdf:value "World War II, 1939-1945"^^xsd:string .
+  ?person am:embarkation/am:rankOnEmbarkation ?rank
 }
-group by ?rank
+
+GROUP BY (?rank)
+ORDER BY DESC (?count)
 ````
 
 ## Count of Tonnage, Horses, men and officers onboard WW1 transport ships/
 
-````
+````sparql
 PREFIX am:<http://collections.aucklandmuseum.com/ontology/core/>
-prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
 SELECT * WHERE {
-?a rdf:type am:Event.
-?a am:transportShip/rdf:value ?ship.
-?a am:grossTonnage ?Tonnage.
-?a am:numberOfHorsess ?horse.
-optional { ?a am:numberOfMen ?men;}
-optional { ?a am:numberOfOfficers ?officers;}
-} 
+  ?embarkation rdf:type am:Event.
+  ?embarkation am:transportShip/rdf:value ?ship.
+  ?embarkation am:grossTonnage ?tonnage.
+  ?embarkation am:numberOfHorses ?horses.
+  optional {?embarkation am:numberOfMen ?men;}
+  optional {?embarkation am:numberOfOfficers ?officers;}
+}
 ````
